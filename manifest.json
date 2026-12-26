@@ -3099,7 +3099,190 @@
     {
       "id": "spheres",
       "title": "Spheres",
-      "items": []
+      "items": [
+        {
+          "id": "sphere_afiny",
+          "index": 0,
+          "name": "Afiny",
+          "zip": "spheres/sphere_afiny.zip",
+          "size": 2523
+        },
+        {
+          "id": "sphere_almaz",
+          "index": 1,
+          "name": "Almaz",
+          "zip": "spheres/sphere_almaz.zip",
+          "size": 12105
+        },
+        {
+          "id": "sphere_apollona",
+          "index": 2,
+          "name": "Apollona",
+          "zip": "spheres/sphere_apollona.zip",
+          "size": 1971
+        },
+        {
+          "id": "sphere_astreya",
+          "index": 3,
+          "name": "Astreya",
+          "zip": "spheres/sphere_astreya.zip",
+          "size": 2100
+        },
+        {
+          "id": "sphere_aurora",
+          "index": 4,
+          "name": "Aurora",
+          "zip": "spheres/sphere_aurora.zip",
+          "size": 18876
+        },
+        {
+          "id": "sphere_cerberus",
+          "index": 5,
+          "name": "Cerberus",
+          "zip": "spheres/sphere_cerberus.zip",
+          "size": 1974
+        },
+        {
+          "id": "sphere_epic",
+          "index": 6,
+          "name": "Epic",
+          "zip": "spheres/sphere_epic.zip",
+          "size": 1776
+        },
+        {
+          "id": "sphere_eye",
+          "index": 7,
+          "name": "Eye",
+          "zip": "spheres/sphere_eye.zip",
+          "size": 12040
+        },
+        {
+          "id": "sphere_flesh",
+          "index": 8,
+          "name": "Flesh",
+          "zip": "spheres/sphere_flesh.zip",
+          "size": 3597
+        },
+        {
+          "id": "sphere_fragment",
+          "index": 9,
+          "name": "Fragment",
+          "zip": "spheres/sphere_fragment.zip",
+          "size": 1759
+        },
+        {
+          "id": "sphere_himery",
+          "index": 10,
+          "name": "Himery",
+          "zip": "spheres/sphere_himery.zip",
+          "size": 1950
+        },
+        {
+          "id": "sphere_legendary",
+          "index": 11,
+          "name": "Legendary",
+          "zip": "spheres/sphere_legendary.zip",
+          "size": 1820
+        },
+        {
+          "id": "sphere_magma",
+          "index": 12,
+          "name": "Magma",
+          "zip": "spheres/sphere_magma.zip",
+          "size": 2151
+        },
+        {
+          "id": "sphere_mythical",
+          "index": 13,
+          "name": "Mythical",
+          "zip": "spheres/sphere_mythical.zip",
+          "size": 1809
+        },
+        {
+          "id": "sphere_old",
+          "index": 14,
+          "name": "Old",
+          "zip": "spheres/sphere_old.zip",
+          "size": 32780
+        },
+        {
+          "id": "sphere_orb",
+          "index": 15,
+          "name": "Orb",
+          "zip": "spheres/sphere_orb.zip",
+          "size": 12004
+        },
+        {
+          "id": "sphere_osirisa",
+          "index": 16,
+          "name": "Osirisa",
+          "zip": "spheres/sphere_osirisa.zip",
+          "size": 1962
+        },
+        {
+          "id": "sphere_pandory",
+          "index": 17,
+          "name": "Pandory",
+          "zip": "spheres/sphere_pandory.zip",
+          "size": 2121
+        },
+        {
+          "id": "sphere_pearl",
+          "index": 18,
+          "name": "Pearl",
+          "zip": "spheres/sphere_pearl.zip",
+          "size": 12456
+        },
+        {
+          "id": "sphere_pokoya",
+          "index": 19,
+          "name": "Pokoya",
+          "zip": "spheres/sphere_pokoya.zip",
+          "size": 1667
+        },
+        {
+          "id": "sphere_pripyatstviya",
+          "index": 20,
+          "name": "Pripyatstviya",
+          "zip": "spheres/sphere_pripyatstviya.zip",
+          "size": 1714
+        },
+        {
+          "id": "sphere_prism",
+          "index": 21,
+          "name": "Prism",
+          "zip": "spheres/sphere_prism.zip",
+          "size": 12172
+        },
+        {
+          "id": "sphere_pumpkin",
+          "index": 22,
+          "name": "Pumpkin",
+          "zip": "spheres/sphere_pumpkin.zip",
+          "size": 1708
+        },
+        {
+          "id": "sphere_rare",
+          "index": 23,
+          "name": "Rare",
+          "zip": "spheres/sphere_rare.zip",
+          "size": 1776
+        },
+        {
+          "id": "sphere_smerch",
+          "index": 24,
+          "name": "Smerch",
+          "zip": "spheres/sphere_smerch.zip",
+          "size": 12937
+        },
+        {
+          "id": "sphere_vulkan",
+          "index": 25,
+          "name": "Vulkan",
+          "zip": "spheres/sphere_vulkan.zip",
+          "size": 12898
+        }
+      ]
     }
   ]
 }
