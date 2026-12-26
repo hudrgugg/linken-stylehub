@@ -1,0 +1,3105 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "swords",
+      "title": "Swords",
+      "items": [
+        {
+          "id": "s0",
+          "index": 0,
+          "name": "Sword #1",
+          "zip": "swords/s0.zip",
+          "size": 1553,
+          "diamondOnly": false
+        },
+        {
+          "id": "s1",
+          "index": 1,
+          "name": "Sword #2",
+          "zip": "swords/s1.zip",
+          "size": 1608,
+          "diamondOnly": false
+        },
+        {
+          "id": "s2",
+          "index": 2,
+          "name": "Sword #3",
+          "zip": "swords/s2.zip",
+          "size": 82214,
+          "diamondOnly": false
+        },
+        {
+          "id": "s3",
+          "index": 3,
+          "name": "Sword #4",
+          "zip": "swords/s3.zip",
+          "size": 85701,
+          "diamondOnly": false
+        },
+        {
+          "id": "s4",
+          "index": 4,
+          "name": "Sword #5",
+          "zip": "swords/s4.zip",
+          "size": 11453,
+          "diamondOnly": false
+        },
+        {
+          "id": "s5",
+          "index": 5,
+          "name": "Sword #6",
+          "zip": "swords/s5.zip",
+          "size": 9204,
+          "diamondOnly": false
+        },
+        {
+          "id": "s6",
+          "index": 6,
+          "name": "Sword #7",
+          "zip": "swords/s6.zip",
+          "size": 4203,
+          "diamondOnly": false
+        },
+        {
+          "id": "s7",
+          "index": 7,
+          "name": "Sword #8",
+          "zip": "swords/s7.zip",
+          "size": 5218,
+          "diamondOnly": false
+        },
+        {
+          "id": "s8",
+          "index": 8,
+          "name": "Sword #9",
+          "zip": "swords/s8.zip",
+          "size": 2114,
+          "diamondOnly": false
+        },
+        {
+          "id": "s9",
+          "index": 9,
+          "name": "Sword #10",
+          "zip": "swords/s9.zip",
+          "size": 2650,
+          "diamondOnly": false
+        },
+        {
+          "id": "s10",
+          "index": 10,
+          "name": "Sword #11",
+          "zip": "swords/s10.zip",
+          "size": 3134,
+          "diamondOnly": false
+        },
+        {
+          "id": "s11",
+          "index": 11,
+          "name": "Sword #12",
+          "zip": "swords/s11.zip",
+          "size": 2523,
+          "diamondOnly": false
+        },
+        {
+          "id": "s12",
+          "index": 12,
+          "name": "Sword #13",
+          "zip": "swords/s12.zip",
+          "size": 3141,
+          "diamondOnly": false
+        },
+        {
+          "id": "s13",
+          "index": 13,
+          "name": "Sword #14",
+          "zip": "swords/s13.zip",
+          "size": 3081,
+          "diamondOnly": false
+        },
+        {
+          "id": "s14",
+          "index": 14,
+          "name": "Sword #15",
+          "zip": "swords/s14.zip",
+          "size": 2518,
+          "diamondOnly": false
+        },
+        {
+          "id": "s15",
+          "index": 15,
+          "name": "Sword #16",
+          "zip": "swords/s15.zip",
+          "size": 2848,
+          "diamondOnly": false
+        },
+        {
+          "id": "s16",
+          "index": 16,
+          "name": "Sword #17",
+          "zip": "swords/s16.zip",
+          "size": 2940,
+          "diamondOnly": false
+        },
+        {
+          "id": "s17",
+          "index": 17,
+          "name": "Sword #18",
+          "zip": "swords/s17.zip",
+          "size": 1943,
+          "diamondOnly": false
+        },
+        {
+          "id": "s18",
+          "index": 18,
+          "name": "Sword #19",
+          "zip": "swords/s18.zip",
+          "size": 2671,
+          "diamondOnly": false
+        },
+        {
+          "id": "s19",
+          "index": 19,
+          "name": "Sword #20",
+          "zip": "swords/s19.zip",
+          "size": 1946,
+          "diamondOnly": false
+        },
+        {
+          "id": "s20",
+          "index": 20,
+          "name": "Sword #21",
+          "zip": "swords/s20.zip",
+          "size": 2523,
+          "diamondOnly": false
+        },
+        {
+          "id": "s21",
+          "index": 21,
+          "name": "Sword #22",
+          "zip": "swords/s21.zip",
+          "size": 1948,
+          "diamondOnly": false
+        },
+        {
+          "id": "s22",
+          "index": 22,
+          "name": "Sword #23",
+          "zip": "swords/s22.zip",
+          "size": 1907,
+          "diamondOnly": false
+        },
+        {
+          "id": "s23",
+          "index": 23,
+          "name": "Sword #24",
+          "zip": "swords/s23.zip",
+          "size": 1504,
+          "diamondOnly": false
+        },
+        {
+          "id": "s24",
+          "index": 24,
+          "name": "Sword #25",
+          "zip": "swords/s24.zip",
+          "size": 3149,
+          "diamondOnly": false
+        },
+        {
+          "id": "s25",
+          "index": 25,
+          "name": "Sword #26",
+          "zip": "swords/s25.zip",
+          "size": 1940,
+          "diamondOnly": false
+        },
+        {
+          "id": "s26",
+          "index": 26,
+          "name": "Sword #27",
+          "zip": "swords/s26.zip",
+          "size": 1945,
+          "diamondOnly": false
+        },
+        {
+          "id": "s27",
+          "index": 27,
+          "name": "Sword #28",
+          "zip": "swords/s27.zip",
+          "size": 1884,
+          "diamondOnly": false
+        },
+        {
+          "id": "s28",
+          "index": 28,
+          "name": "Sword #29",
+          "zip": "swords/s28.zip",
+          "size": 1942,
+          "diamondOnly": false
+        },
+        {
+          "id": "s29",
+          "index": 29,
+          "name": "Sword #30",
+          "zip": "swords/s29.zip",
+          "size": 1008,
+          "diamondOnly": false
+        },
+        {
+          "id": "s30",
+          "index": 30,
+          "name": "Sword #31",
+          "zip": "swords/s30.zip",
+          "size": 1008,
+          "diamondOnly": false
+        },
+        {
+          "id": "s31",
+          "index": 31,
+          "name": "Sword #32",
+          "zip": "swords/s31.zip",
+          "size": 1006,
+          "diamondOnly": false
+        },
+        {
+          "id": "s32",
+          "index": 32,
+          "name": "Sword #33",
+          "zip": "swords/s32.zip",
+          "size": 1009,
+          "diamondOnly": false
+        },
+        {
+          "id": "s33",
+          "index": 33,
+          "name": "Sword #34",
+          "zip": "swords/s33.zip",
+          "size": 1001,
+          "diamondOnly": false
+        },
+        {
+          "id": "s34",
+          "index": 34,
+          "name": "Sword #35",
+          "zip": "swords/s34.zip",
+          "size": 3132,
+          "diamondOnly": false
+        },
+        {
+          "id": "s35",
+          "index": 35,
+          "name": "Sword #36",
+          "zip": "swords/s35.zip",
+          "size": 1505,
+          "diamondOnly": false
+        },
+        {
+          "id": "s36",
+          "index": 36,
+          "name": "Sword #37",
+          "zip": "swords/s36.zip",
+          "size": 2369,
+          "diamondOnly": false
+        },
+        {
+          "id": "s37",
+          "index": 37,
+          "name": "Sword #38",
+          "zip": "swords/s37.zip",
+          "size": 1505,
+          "diamondOnly": false
+        },
+        {
+          "id": "s38",
+          "index": 38,
+          "name": "Sword #39",
+          "zip": "swords/s38.zip",
+          "size": 2368,
+          "diamondOnly": false
+        },
+        {
+          "id": "s39",
+          "index": 39,
+          "name": "Sword #40",
+          "zip": "swords/s39.zip",
+          "size": 1509,
+          "diamondOnly": false
+        },
+        {
+          "id": "s40",
+          "index": 40,
+          "name": "Sword #41",
+          "zip": "swords/s40.zip",
+          "size": 2369,
+          "diamondOnly": false
+        },
+        {
+          "id": "s41",
+          "index": 41,
+          "name": "Sword #42",
+          "zip": "swords/s41.zip",
+          "size": 1498,
+          "diamondOnly": false
+        },
+        {
+          "id": "s42",
+          "index": 42,
+          "name": "Sword #43",
+          "zip": "swords/s42.zip",
+          "size": 3021,
+          "diamondOnly": false
+        },
+        {
+          "id": "s43",
+          "index": 43,
+          "name": "Sword #44",
+          "zip": "swords/s43.zip",
+          "size": 1503,
+          "diamondOnly": false
+        },
+        {
+          "id": "s44",
+          "index": 44,
+          "name": "Sword #45",
+          "zip": "swords/s44.zip",
+          "size": 3036,
+          "diamondOnly": false
+        },
+        {
+          "id": "s45",
+          "index": 45,
+          "name": "Sword #46",
+          "zip": "swords/s45.zip",
+          "size": 1505,
+          "diamondOnly": false
+        },
+        {
+          "id": "s46",
+          "index": 46,
+          "name": "Sword #47",
+          "zip": "swords/s46.zip",
+          "size": 3022,
+          "diamondOnly": false
+        },
+        {
+          "id": "s47",
+          "index": 47,
+          "name": "Sword #48",
+          "zip": "swords/s47.zip",
+          "size": 1009,
+          "diamondOnly": false
+        },
+        {
+          "id": "s48",
+          "index": 48,
+          "name": "Sword #49",
+          "zip": "swords/s48.zip",
+          "size": 58622,
+          "diamondOnly": false
+        },
+        {
+          "id": "s49",
+          "index": 49,
+          "name": "Sword #50",
+          "zip": "swords/s49.zip",
+          "size": 3047,
+          "diamondOnly": false
+        },
+        {
+          "id": "s50",
+          "index": 50,
+          "name": "Sword #51",
+          "zip": "swords/s50.zip",
+          "size": 2566,
+          "diamondOnly": false
+        },
+        {
+          "id": "s51",
+          "index": 51,
+          "name": "Sword #52",
+          "zip": "swords/s51.zip",
+          "size": 1593,
+          "diamondOnly": false
+        },
+        {
+          "id": "s52",
+          "index": 52,
+          "name": "Sword #53",
+          "zip": "swords/s52.zip",
+          "size": 2335,
+          "diamondOnly": false
+        },
+        {
+          "id": "s53",
+          "index": 53,
+          "name": "Sword #54",
+          "zip": "swords/s53.zip",
+          "size": 1009,
+          "diamondOnly": false
+        },
+        {
+          "id": "s54",
+          "index": 54,
+          "name": "Sword #55",
+          "zip": "swords/s54.zip",
+          "size": 1136,
+          "diamondOnly": false
+        },
+        {
+          "id": "s55",
+          "index": 55,
+          "name": "Sword #56",
+          "zip": "swords/s55.zip",
+          "size": 1005,
+          "diamondOnly": false
+        },
+        {
+          "id": "s56",
+          "index": 56,
+          "name": "Sword #57",
+          "zip": "swords/s56.zip",
+          "size": 1163,
+          "diamondOnly": false
+        },
+        {
+          "id": "s57",
+          "index": 57,
+          "name": "Sword #58",
+          "zip": "swords/s57.zip",
+          "size": 1002,
+          "diamondOnly": false
+        },
+        {
+          "id": "s58",
+          "index": 58,
+          "name": "Sword #59",
+          "zip": "swords/s58.zip",
+          "size": 995,
+          "diamondOnly": false
+        },
+        {
+          "id": "s59",
+          "index": 59,
+          "name": "Sword #60",
+          "zip": "swords/s59.zip",
+          "size": 1019,
+          "diamondOnly": false
+        },
+        {
+          "id": "s60",
+          "index": 60,
+          "name": "Sword #61",
+          "zip": "swords/s60.zip",
+          "size": 1017,
+          "diamondOnly": false
+        },
+        {
+          "id": "s61",
+          "index": 61,
+          "name": "Sword #62",
+          "zip": "swords/s61.zip",
+          "size": 2564,
+          "diamondOnly": false
+        },
+        {
+          "id": "s62",
+          "index": 62,
+          "name": "Sword #63",
+          "zip": "swords/s62.zip",
+          "size": 5247,
+          "diamondOnly": false
+        },
+        {
+          "id": "s63",
+          "index": 63,
+          "name": "Sword #64 (Diamond)",
+          "zip": "swords/s63.zip",
+          "size": 1489,
+          "diamondOnly": true
+        },
+        {
+          "id": "s64",
+          "index": 64,
+          "name": "Sword #65",
+          "zip": "swords/s64.zip",
+          "size": 4416,
+          "diamondOnly": false
+        },
+        {
+          "id": "s65",
+          "index": 65,
+          "name": "Sword #66",
+          "zip": "swords/s65.zip",
+          "size": 88884,
+          "diamondOnly": false
+        },
+        {
+          "id": "s66",
+          "index": 66,
+          "name": "Sword #67",
+          "zip": "swords/s66.zip",
+          "size": 11964,
+          "diamondOnly": false
+        },
+        {
+          "id": "s67",
+          "index": 67,
+          "name": "Sword #68",
+          "zip": "swords/s67.zip",
+          "size": 5351,
+          "diamondOnly": false
+        },
+        {
+          "id": "s68",
+          "index": 68,
+          "name": "Sword #69",
+          "zip": "swords/s68.zip",
+          "size": 4395,
+          "diamondOnly": false
+        },
+        {
+          "id": "s69",
+          "index": 69,
+          "name": "Sword #70",
+          "zip": "swords/s69.zip",
+          "size": 3416,
+          "diamondOnly": false
+        },
+        {
+          "id": "s70",
+          "index": 70,
+          "name": "Sword #71",
+          "zip": "swords/s70.zip",
+          "size": 3292,
+          "diamondOnly": false
+        },
+        {
+          "id": "s71",
+          "index": 71,
+          "name": "Sword #72",
+          "zip": "swords/s71.zip",
+          "size": 2957,
+          "diamondOnly": false
+        },
+        {
+          "id": "s72",
+          "index": 72,
+          "name": "Sword #73",
+          "zip": "swords/s72.zip",
+          "size": 2601,
+          "diamondOnly": false
+        },
+        {
+          "id": "s73",
+          "index": 73,
+          "name": "Sword #74",
+          "zip": "swords/s73.zip",
+          "size": 2651,
+          "diamondOnly": false
+        },
+        {
+          "id": "s74",
+          "index": 74,
+          "name": "Sword #75",
+          "zip": "swords/s74.zip",
+          "size": 763,
+          "diamondOnly": false
+        }
+      ]
+    },
+    {
+      "id": "maces",
+      "title": "Maces",
+      "items": [
+        {
+          "id": "s0",
+          "index": 0,
+          "name": "Mace #1",
+          "zip": "maces/s0.zip",
+          "size": 4801
+        },
+        {
+          "id": "s1",
+          "index": 1,
+          "name": "Mace #2",
+          "zip": "maces/s1.zip",
+          "size": 578558
+        },
+        {
+          "id": "s2",
+          "index": 2,
+          "name": "Mace #3",
+          "zip": "maces/s2.zip",
+          "size": 7606
+        },
+        {
+          "id": "s3",
+          "index": 3,
+          "name": "Mace #4",
+          "zip": "maces/s3.zip",
+          "size": 19154
+        },
+        {
+          "id": "s4",
+          "index": 4,
+          "name": "Mace #5",
+          "zip": "maces/s4.zip",
+          "size": 2983
+        },
+        {
+          "id": "s5",
+          "index": 5,
+          "name": "Mace #6",
+          "zip": "maces/s5.zip",
+          "size": 2090
+        },
+        {
+          "id": "s6",
+          "index": 6,
+          "name": "Mace #7",
+          "zip": "maces/s6.zip",
+          "size": 5861
+        },
+        {
+          "id": "s7",
+          "index": 7,
+          "name": "Mace #8",
+          "zip": "maces/s7.zip",
+          "size": 25628
+        },
+        {
+          "id": "s8",
+          "index": 8,
+          "name": "Mace #9",
+          "zip": "maces/s8.zip",
+          "size": 9558
+        },
+        {
+          "id": "s9",
+          "index": 9,
+          "name": "Mace #10",
+          "zip": "maces/s9.zip",
+          "size": 2744
+        },
+        {
+          "id": "s10",
+          "index": 10,
+          "name": "Mace #11",
+          "zip": "maces/s10.zip",
+          "size": 2734
+        },
+        {
+          "id": "s11",
+          "index": 11,
+          "name": "Mace #12",
+          "zip": "maces/s11.zip",
+          "size": 1046
+        },
+        {
+          "id": "s12",
+          "index": 12,
+          "name": "Mace #13",
+          "zip": "maces/s12.zip",
+          "size": 2528
+        },
+        {
+          "id": "s13",
+          "index": 13,
+          "name": "Mace #14",
+          "zip": "maces/s13.zip",
+          "size": 2224
+        },
+        {
+          "id": "s14",
+          "index": 14,
+          "name": "Mace #15",
+          "zip": "maces/s14.zip",
+          "size": 3107
+        },
+        {
+          "id": "s15",
+          "index": 15,
+          "name": "Mace #16",
+          "zip": "maces/s15.zip",
+          "size": 7086
+        },
+        {
+          "id": "s16",
+          "index": 16,
+          "name": "Mace #17",
+          "zip": "maces/s16.zip",
+          "size": 2267
+        },
+        {
+          "id": "s17",
+          "index": 17,
+          "name": "Mace #18",
+          "zip": "maces/s17.zip",
+          "size": 2415
+        },
+        {
+          "id": "s18",
+          "index": 18,
+          "name": "Mace #19",
+          "zip": "maces/s18.zip",
+          "size": 4767
+        },
+        {
+          "id": "s19",
+          "index": 19,
+          "name": "Mace #20",
+          "zip": "maces/s19.zip",
+          "size": 1473
+        },
+        {
+          "id": "s20",
+          "index": 20,
+          "name": "Mace #21",
+          "zip": "maces/s20.zip",
+          "size": 2999
+        },
+        {
+          "id": "s21",
+          "index": 21,
+          "name": "Mace #22",
+          "zip": "maces/s21.zip",
+          "size": 1836
+        },
+        {
+          "id": "s22",
+          "index": 22,
+          "name": "Mace #23",
+          "zip": "maces/s22.zip",
+          "size": 1534
+        },
+        {
+          "id": "s23",
+          "index": 23,
+          "name": "Mace #24",
+          "zip": "maces/s23.zip",
+          "size": 2311
+        },
+        {
+          "id": "s24",
+          "index": 24,
+          "name": "Mace #25",
+          "zip": "maces/s24.zip",
+          "size": 2311
+        },
+        {
+          "id": "s25",
+          "index": 25,
+          "name": "Mace #26",
+          "zip": "maces/s25.zip",
+          "size": 4771
+        },
+        {
+          "id": "s26",
+          "index": 26,
+          "name": "Mace #27",
+          "zip": "maces/s26.zip",
+          "size": 2099
+        },
+        {
+          "id": "s27",
+          "index": 27,
+          "name": "Mace #28",
+          "zip": "maces/s27.zip",
+          "size": 8096
+        },
+        {
+          "id": "s28",
+          "index": 28,
+          "name": "Mace #29",
+          "zip": "maces/s28.zip",
+          "size": 2013
+        },
+        {
+          "id": "s29",
+          "index": 29,
+          "name": "Mace #30",
+          "zip": "maces/s29.zip",
+          "size": 10643
+        },
+        {
+          "id": "s30",
+          "index": 30,
+          "name": "Mace #31",
+          "zip": "maces/s30.zip",
+          "size": 3797
+        },
+        {
+          "id": "s31",
+          "index": 31,
+          "name": "Mace #32",
+          "zip": "maces/s31.zip",
+          "size": 2574
+        }
+      ]
+    },
+    {
+      "id": "apples",
+      "title": "Apples",
+      "items": [
+        {
+          "id": "s0",
+          "index": 0,
+          "name": "Apple #1",
+          "zip": "apples/s0.zip",
+          "size": 202319
+        },
+        {
+          "id": "s1",
+          "index": 1,
+          "name": "Apple #2",
+          "zip": "apples/s1.zip",
+          "size": 196203
+        },
+        {
+          "id": "s2",
+          "index": 2,
+          "name": "Apple #3",
+          "zip": "apples/s2.zip",
+          "size": 200590
+        },
+        {
+          "id": "s3",
+          "index": 3,
+          "name": "Apple #4",
+          "zip": "apples/s3.zip",
+          "size": 209039
+        },
+        {
+          "id": "s4",
+          "index": 4,
+          "name": "Apple #5",
+          "zip": "apples/s4.zip",
+          "size": 192398
+        },
+        {
+          "id": "s5",
+          "index": 5,
+          "name": "Apple #6",
+          "zip": "apples/s5.zip",
+          "size": 214870
+        },
+        {
+          "id": "s6",
+          "index": 6,
+          "name": "Apple #7",
+          "zip": "apples/s6.zip",
+          "size": 196369
+        },
+        {
+          "id": "s7",
+          "index": 7,
+          "name": "Apple #8",
+          "zip": "apples/s7.zip",
+          "size": 205465
+        },
+        {
+          "id": "s8",
+          "index": 8,
+          "name": "Apple #9",
+          "zip": "apples/s8.zip",
+          "size": 217194
+        },
+        {
+          "id": "s9",
+          "index": 9,
+          "name": "Apple #10",
+          "zip": "apples/s9.zip",
+          "size": 216135
+        },
+        {
+          "id": "s10",
+          "index": 10,
+          "name": "Apple #11",
+          "zip": "apples/s10.zip",
+          "size": 166033
+        },
+        {
+          "id": "s11",
+          "index": 11,
+          "name": "Apple #12",
+          "zip": "apples/s11.zip",
+          "size": 2858
+        },
+        {
+          "id": "s12",
+          "index": 12,
+          "name": "Apple #13",
+          "zip": "apples/s12.zip",
+          "size": 36509
+        },
+        {
+          "id": "s13",
+          "index": 13,
+          "name": "Apple #14",
+          "zip": "apples/s13.zip",
+          "size": 37124
+        },
+        {
+          "id": "s14",
+          "index": 14,
+          "name": "Apple #15",
+          "zip": "apples/s14.zip",
+          "size": 96715
+        },
+        {
+          "id": "s15",
+          "index": 15,
+          "name": "Apple #16",
+          "zip": "apples/s15.zip",
+          "size": 10707
+        },
+        {
+          "id": "s16",
+          "index": 16,
+          "name": "Apple #17",
+          "zip": "apples/s16.zip",
+          "size": 12199
+        },
+        {
+          "id": "s17",
+          "index": 17,
+          "name": "Apple #18",
+          "zip": "apples/s17.zip",
+          "size": 12354
+        },
+        {
+          "id": "s18",
+          "index": 18,
+          "name": "Apple #19",
+          "zip": "apples/s18.zip",
+          "size": 12412
+        },
+        {
+          "id": "s19",
+          "index": 19,
+          "name": "Apple #20",
+          "zip": "apples/s19.zip",
+          "size": 12443
+        },
+        {
+          "id": "s20",
+          "index": 20,
+          "name": "Apple #21",
+          "zip": "apples/s20.zip",
+          "size": 12346
+        },
+        {
+          "id": "s21",
+          "index": 21,
+          "name": "Apple #22",
+          "zip": "apples/s21.zip",
+          "size": 12279
+        },
+        {
+          "id": "s22",
+          "index": 22,
+          "name": "Apple #23",
+          "zip": "apples/s22.zip",
+          "size": 10021
+        },
+        {
+          "id": "s23",
+          "index": 23,
+          "name": "Apple #24",
+          "zip": "apples/s23.zip",
+          "size": 12188
+        },
+        {
+          "id": "s24",
+          "index": 24,
+          "name": "Apple #25",
+          "zip": "apples/s24.zip",
+          "size": 13858
+        },
+        {
+          "id": "s25",
+          "index": 25,
+          "name": "Apple #26",
+          "zip": "apples/s25.zip",
+          "size": 18548
+        },
+        {
+          "id": "s26",
+          "index": 26,
+          "name": "Apple #27",
+          "zip": "apples/s26.zip",
+          "size": 3170
+        },
+        {
+          "id": "s27",
+          "index": 27,
+          "name": "Apple #28",
+          "zip": "apples/s27.zip",
+          "size": 3177
+        },
+        {
+          "id": "s28",
+          "index": 28,
+          "name": "Apple #29",
+          "zip": "apples/s28.zip",
+          "size": 3179
+        },
+        {
+          "id": "s29",
+          "index": 29,
+          "name": "Apple #30",
+          "zip": "apples/s29.zip",
+          "size": 3056
+        },
+        {
+          "id": "s30",
+          "index": 30,
+          "name": "Apple #31",
+          "zip": "apples/s30.zip",
+          "size": 3119
+        },
+        {
+          "id": "s31",
+          "index": 31,
+          "name": "Apple #32",
+          "zip": "apples/s31.zip",
+          "size": 3145
+        },
+        {
+          "id": "s32",
+          "index": 32,
+          "name": "Apple #33",
+          "zip": "apples/s32.zip",
+          "size": 27208
+        },
+        {
+          "id": "s33",
+          "index": 33,
+          "name": "Apple #34",
+          "zip": "apples/s33.zip",
+          "size": 47644
+        },
+        {
+          "id": "s34",
+          "index": 34,
+          "name": "Apple #35",
+          "zip": "apples/s34.zip",
+          "size": 27838
+        }
+      ]
+    },
+    {
+      "id": "armor_diamond",
+      "title": "Diamond Armor",
+      "items": [
+        {
+          "id": "1",
+          "index": 1,
+          "name": "Diamond Set #1",
+          "zip": "armor_diamond/1.zip",
+          "size": 5635
+        },
+        {
+          "id": "2",
+          "index": 2,
+          "name": "Diamond Set #2",
+          "zip": "armor_diamond/2.zip",
+          "size": 3121
+        },
+        {
+          "id": "3",
+          "index": 3,
+          "name": "Diamond Set #3",
+          "zip": "armor_diamond/3.zip",
+          "size": 7159
+        },
+        {
+          "id": "4",
+          "index": 4,
+          "name": "Diamond Set #4",
+          "zip": "armor_diamond/4.zip",
+          "size": 6415
+        },
+        {
+          "id": "5",
+          "index": 5,
+          "name": "Diamond Set #5",
+          "zip": "armor_diamond/5.zip",
+          "size": 5697
+        },
+        {
+          "id": "6",
+          "index": 6,
+          "name": "Diamond Set #6",
+          "zip": "armor_diamond/6.zip",
+          "size": 5919
+        },
+        {
+          "id": "7",
+          "index": 7,
+          "name": "Diamond Set #7",
+          "zip": "armor_diamond/7.zip",
+          "size": 7313
+        },
+        {
+          "id": "8",
+          "index": 8,
+          "name": "Diamond Set #8",
+          "zip": "armor_diamond/8.zip",
+          "size": 4993
+        },
+        {
+          "id": "9",
+          "index": 9,
+          "name": "Diamond Set #9",
+          "zip": "armor_diamond/9.zip",
+          "size": 7273
+        },
+        {
+          "id": "10",
+          "index": 10,
+          "name": "Diamond Set #10",
+          "zip": "armor_diamond/10.zip",
+          "size": 3693
+        },
+        {
+          "id": "11",
+          "index": 11,
+          "name": "Diamond Set #11",
+          "zip": "armor_diamond/11.zip",
+          "size": 7927
+        },
+        {
+          "id": "12",
+          "index": 12,
+          "name": "Diamond Set #12",
+          "zip": "armor_diamond/12.zip",
+          "size": 4673
+        },
+        {
+          "id": "13",
+          "index": 13,
+          "name": "Diamond Set #13",
+          "zip": "armor_diamond/13.zip",
+          "size": 5359
+        },
+        {
+          "id": "14",
+          "index": 14,
+          "name": "Diamond Set #14",
+          "zip": "armor_diamond/14.zip",
+          "size": 5309
+        },
+        {
+          "id": "15",
+          "index": 15,
+          "name": "Diamond Set #15",
+          "zip": "armor_diamond/15.zip",
+          "size": 5089
+        },
+        {
+          "id": "16",
+          "index": 16,
+          "name": "Diamond Set #16",
+          "zip": "armor_diamond/16.zip",
+          "size": 4993
+        },
+        {
+          "id": "17",
+          "index": 17,
+          "name": "Diamond Set #17",
+          "zip": "armor_diamond/17.zip",
+          "size": 4631
+        },
+        {
+          "id": "18",
+          "index": 18,
+          "name": "Diamond Set #18",
+          "zip": "armor_diamond/18.zip",
+          "size": 5671
+        },
+        {
+          "id": "19",
+          "index": 19,
+          "name": "Diamond Set #19",
+          "zip": "armor_diamond/19.zip",
+          "size": 4643
+        },
+        {
+          "id": "20",
+          "index": 20,
+          "name": "Diamond Set #20",
+          "zip": "armor_diamond/20.zip",
+          "size": 8893
+        },
+        {
+          "id": "21",
+          "index": 21,
+          "name": "Diamond Set #21",
+          "zip": "armor_diamond/21.zip",
+          "size": 7723
+        },
+        {
+          "id": "22",
+          "index": 22,
+          "name": "Diamond Set #22",
+          "zip": "armor_diamond/22.zip",
+          "size": 3669
+        }
+      ]
+    },
+    {
+      "id": "armor_netherite",
+      "title": "Netherite Armor",
+      "items": [
+        {
+          "id": "1",
+          "index": 1,
+          "name": "Netherite Set #1",
+          "zip": "armor_netherite/1.zip",
+          "size": 4069
+        },
+        {
+          "id": "2",
+          "index": 2,
+          "name": "Netherite Set #2",
+          "zip": "armor_netherite/2.zip",
+          "size": 3439
+        },
+        {
+          "id": "3",
+          "index": 3,
+          "name": "Netherite Set #3",
+          "zip": "armor_netherite/3.zip",
+          "size": 4199
+        },
+        {
+          "id": "4",
+          "index": 4,
+          "name": "Netherite Set #4",
+          "zip": "armor_netherite/4.zip",
+          "size": 5137
+        },
+        {
+          "id": "5",
+          "index": 5,
+          "name": "Netherite Set #5",
+          "zip": "armor_netherite/5.zip",
+          "size": 6237
+        },
+        {
+          "id": "6",
+          "index": 6,
+          "name": "Netherite Set #6",
+          "zip": "armor_netherite/6.zip",
+          "size": 7049
+        },
+        {
+          "id": "7",
+          "index": 7,
+          "name": "Netherite Set #7",
+          "zip": "armor_netherite/7.zip",
+          "size": 3239
+        },
+        {
+          "id": "8",
+          "index": 8,
+          "name": "Netherite Set #8",
+          "zip": "armor_netherite/8.zip",
+          "size": 7077
+        },
+        {
+          "id": "9",
+          "index": 9,
+          "name": "Netherite Set #9",
+          "zip": "armor_netherite/9.zip",
+          "size": 6561
+        },
+        {
+          "id": "10",
+          "index": 10,
+          "name": "Netherite Set #10",
+          "zip": "armor_netherite/10.zip",
+          "size": 8835
+        },
+        {
+          "id": "11",
+          "index": 11,
+          "name": "Netherite Set #11",
+          "zip": "armor_netherite/11.zip",
+          "size": 4845
+        },
+        {
+          "id": "12",
+          "index": 12,
+          "name": "Netherite Set #12",
+          "zip": "armor_netherite/12.zip",
+          "size": 4391
+        },
+        {
+          "id": "13",
+          "index": 13,
+          "name": "Netherite Set #13",
+          "zip": "armor_netherite/13.zip",
+          "size": 8549
+        },
+        {
+          "id": "14",
+          "index": 14,
+          "name": "Netherite Set #14",
+          "zip": "armor_netherite/14.zip",
+          "size": 4097
+        },
+        {
+          "id": "15",
+          "index": 15,
+          "name": "Netherite Set #15",
+          "zip": "armor_netherite/15.zip",
+          "size": 4403
+        },
+        {
+          "id": "16",
+          "index": 16,
+          "name": "Netherite Set #16",
+          "zip": "armor_netherite/16.zip",
+          "size": 4543
+        },
+        {
+          "id": "17",
+          "index": 17,
+          "name": "Netherite Set #17",
+          "zip": "armor_netherite/17.zip",
+          "size": 6689
+        },
+        {
+          "id": "18",
+          "index": 18,
+          "name": "Netherite Set #18",
+          "zip": "armor_netherite/18.zip",
+          "size": 4721
+        },
+        {
+          "id": "19",
+          "index": 19,
+          "name": "Netherite Set #19",
+          "zip": "armor_netherite/19.zip",
+          "size": 5411
+        },
+        {
+          "id": "20",
+          "index": 20,
+          "name": "Netherite Set #20",
+          "zip": "armor_netherite/20.zip",
+          "size": 5311
+        },
+        {
+          "id": "21",
+          "index": 21,
+          "name": "Netherite Set #21",
+          "zip": "armor_netherite/21.zip",
+          "size": 4333
+        },
+        {
+          "id": "22",
+          "index": 22,
+          "name": "Netherite Set #22",
+          "zip": "armor_netherite/22.zip",
+          "size": 3057
+        },
+        {
+          "id": "23",
+          "index": 23,
+          "name": "Netherite Set #23",
+          "zip": "armor_netherite/23.zip",
+          "size": 6137
+        },
+        {
+          "id": "24",
+          "index": 24,
+          "name": "Netherite Set #24",
+          "zip": "armor_netherite/24.zip",
+          "size": 6689
+        },
+        {
+          "id": "25",
+          "index": 25,
+          "name": "Netherite Set #25",
+          "zip": "armor_netherite/25.zip",
+          "size": 3367
+        },
+        {
+          "id": "26",
+          "index": 26,
+          "name": "Netherite Set #26",
+          "zip": "armor_netherite/26.zip",
+          "size": 8575
+        },
+        {
+          "id": "27",
+          "index": 27,
+          "name": "Netherite Set #27",
+          "zip": "armor_netherite/27.zip",
+          "size": 9495
+        },
+        {
+          "id": "28",
+          "index": 28,
+          "name": "Netherite Set #28",
+          "zip": "armor_netherite/28.zip",
+          "size": 238047
+        },
+        {
+          "id": "29",
+          "index": 29,
+          "name": "Netherite Set #29",
+          "zip": "armor_netherite/29.zip",
+          "size": 3219
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "title": "Fire",
+      "items": [
+        {
+          "id": "1",
+          "index": 1,
+          "name": "Fire #1",
+          "zip": "fire/1.zip",
+          "size": 290239
+        },
+        {
+          "id": "2",
+          "index": 2,
+          "name": "Fire #2",
+          "zip": "fire/2.zip",
+          "size": 283151
+        },
+        {
+          "id": "3",
+          "index": 3,
+          "name": "Fire #3",
+          "zip": "fire/3.zip",
+          "size": 289313
+        },
+        {
+          "id": "4",
+          "index": 4,
+          "name": "Fire #4",
+          "zip": "fire/4.zip",
+          "size": 284405
+        },
+        {
+          "id": "5",
+          "index": 5,
+          "name": "Fire #5",
+          "zip": "fire/5.zip",
+          "size": 290455
+        },
+        {
+          "id": "6",
+          "index": 6,
+          "name": "Fire #6",
+          "zip": "fire/6.zip",
+          "size": 285345
+        },
+        {
+          "id": "7",
+          "index": 7,
+          "name": "Fire #7",
+          "zip": "fire/7.zip",
+          "size": 290927
+        },
+        {
+          "id": "8",
+          "index": 8,
+          "name": "Fire #8",
+          "zip": "fire/8.zip",
+          "size": 227329
+        },
+        {
+          "id": "9",
+          "index": 9,
+          "name": "Fire #9",
+          "zip": "fire/9.zip",
+          "size": 175629
+        },
+        {
+          "id": "10",
+          "index": 10,
+          "name": "Fire #10",
+          "zip": "fire/10.zip",
+          "size": 217733
+        },
+        {
+          "id": "11",
+          "index": 11,
+          "name": "Fire #11",
+          "zip": "fire/11.zip",
+          "size": 341335
+        },
+        {
+          "id": "12",
+          "index": 12,
+          "name": "Fire #12",
+          "zip": "fire/12.zip",
+          "size": 300697
+        },
+        {
+          "id": "13",
+          "index": 13,
+          "name": "Fire #13",
+          "zip": "fire/13.zip",
+          "size": 299283
+        }
+      ]
+    },
+    {
+      "id": "skies",
+      "title": "Skyboxes",
+      "items": [
+        {
+          "id": "0",
+          "index": 0,
+          "name": "Sky #1",
+          "zip": "skies/0.zip",
+          "size": 858157
+        },
+        {
+          "id": "1",
+          "index": 1,
+          "name": "Sky #2",
+          "zip": "skies/1.zip",
+          "size": 512729
+        },
+        {
+          "id": "2",
+          "index": 2,
+          "name": "Sky #3",
+          "zip": "skies/2.zip",
+          "size": 862643
+        },
+        {
+          "id": "3",
+          "index": 3,
+          "name": "Sky #4",
+          "zip": "skies/3.zip",
+          "size": 619301
+        },
+        {
+          "id": "4",
+          "index": 4,
+          "name": "Sky #5",
+          "zip": "skies/4.zip",
+          "size": 433731
+        },
+        {
+          "id": "5",
+          "index": 5,
+          "name": "Sky #6",
+          "zip": "skies/5.zip",
+          "size": 316159
+        },
+        {
+          "id": "6",
+          "index": 6,
+          "name": "Sky #7",
+          "zip": "skies/6.zip",
+          "size": 1671409
+        },
+        {
+          "id": "7",
+          "index": 7,
+          "name": "Sky #8",
+          "zip": "skies/7.zip",
+          "size": 1338473
+        },
+        {
+          "id": "8",
+          "index": 8,
+          "name": "Sky #9",
+          "zip": "skies/8.zip",
+          "size": 1323709
+        },
+        {
+          "id": "9",
+          "index": 9,
+          "name": "Sky #10",
+          "zip": "skies/9.zip",
+          "size": 639371
+        },
+        {
+          "id": "10",
+          "index": 10,
+          "name": "Sky #11",
+          "zip": "skies/10.zip",
+          "size": 1017241
+        },
+        {
+          "id": "11",
+          "index": 11,
+          "name": "Sky #12",
+          "zip": "skies/11.zip",
+          "size": 695165
+        },
+        {
+          "id": "12",
+          "index": 12,
+          "name": "Sky #13",
+          "zip": "skies/12.zip",
+          "size": 670601
+        },
+        {
+          "id": "13",
+          "index": 13,
+          "name": "Sky #14",
+          "zip": "skies/13.zip",
+          "size": 501858
+        },
+        {
+          "id": "14",
+          "index": 14,
+          "name": "Sky #15",
+          "zip": "skies/14.zip",
+          "size": 1392725
+        },
+        {
+          "id": "15",
+          "index": 15,
+          "name": "Sky #16",
+          "zip": "skies/15.zip",
+          "size": 956579
+        },
+        {
+          "id": "16",
+          "index": 16,
+          "name": "Sky #17",
+          "zip": "skies/16.zip",
+          "size": 752355
+        },
+        {
+          "id": "17",
+          "index": 17,
+          "name": "Sky #18",
+          "zip": "skies/17.zip",
+          "size": 436595
+        },
+        {
+          "id": "18",
+          "index": 18,
+          "name": "Sky #19",
+          "zip": "skies/18.zip",
+          "size": 687262
+        },
+        {
+          "id": "19",
+          "index": 19,
+          "name": "Sky #20",
+          "zip": "skies/19.zip",
+          "size": 420859
+        },
+        {
+          "id": "20",
+          "index": 20,
+          "name": "Sky #21",
+          "zip": "skies/20.zip",
+          "size": 736996
+        },
+        {
+          "id": "21",
+          "index": 21,
+          "name": "Sky #22",
+          "zip": "skies/21.zip",
+          "size": 505063
+        },
+        {
+          "id": "22",
+          "index": 22,
+          "name": "Sky #23",
+          "zip": "skies/22.zip",
+          "size": 191526
+        },
+        {
+          "id": "23",
+          "index": 23,
+          "name": "Sky #24",
+          "zip": "skies/23.zip",
+          "size": 146160
+        },
+        {
+          "id": "24",
+          "index": 24,
+          "name": "Sky #25",
+          "zip": "skies/24.zip",
+          "size": 1347917
+        },
+        {
+          "id": "25",
+          "index": 25,
+          "name": "Sky #26",
+          "zip": "skies/25.zip",
+          "size": 912910
+        },
+        {
+          "id": "26",
+          "index": 26,
+          "name": "Sky #27",
+          "zip": "skies/26.zip",
+          "size": 1173023
+        },
+        {
+          "id": "27",
+          "index": 27,
+          "name": "Sky #28",
+          "zip": "skies/27.zip",
+          "size": 824111
+        },
+        {
+          "id": "28",
+          "index": 28,
+          "name": "Sky #29",
+          "zip": "skies/28.zip",
+          "size": 417538
+        },
+        {
+          "id": "29",
+          "index": 29,
+          "name": "Sky #30",
+          "zip": "skies/29.zip",
+          "size": 290402
+        },
+        {
+          "id": "30",
+          "index": 30,
+          "name": "Sky #31",
+          "zip": "skies/30.zip",
+          "size": 864557
+        },
+        {
+          "id": "31",
+          "index": 31,
+          "name": "Sky #32",
+          "zip": "skies/31.zip",
+          "size": 460755
+        },
+        {
+          "id": "32",
+          "index": 32,
+          "name": "Sky #33",
+          "zip": "skies/32.zip",
+          "size": 916796
+        },
+        {
+          "id": "33",
+          "index": 33,
+          "name": "Sky #34",
+          "zip": "skies/33.zip",
+          "size": 634525
+        },
+        {
+          "id": "34",
+          "index": 34,
+          "name": "Sky #35",
+          "zip": "skies/34.zip",
+          "size": 1461999
+        },
+        {
+          "id": "35",
+          "index": 35,
+          "name": "Sky #36",
+          "zip": "skies/35.zip",
+          "size": 1092821
+        },
+        {
+          "id": "36",
+          "index": 36,
+          "name": "Sky #37",
+          "zip": "skies/36.zip",
+          "size": 845691
+        },
+        {
+          "id": "37",
+          "index": 37,
+          "name": "Sky #38",
+          "zip": "skies/37.zip",
+          "size": 615834
+        },
+        {
+          "id": "38",
+          "index": 38,
+          "name": "Sky #39",
+          "zip": "skies/38.zip",
+          "size": 1426026
+        },
+        {
+          "id": "39",
+          "index": 39,
+          "name": "Sky #40",
+          "zip": "skies/39.zip",
+          "size": 999516
+        },
+        {
+          "id": "40",
+          "index": 40,
+          "name": "Sky #41",
+          "zip": "skies/40.zip",
+          "size": 605780
+        },
+        {
+          "id": "41",
+          "index": 41,
+          "name": "Sky #42",
+          "zip": "skies/41.zip",
+          "size": 344865
+        },
+        {
+          "id": "42",
+          "index": 42,
+          "name": "Sky #43",
+          "zip": "skies/42.zip",
+          "size": 2460936
+        },
+        {
+          "id": "43",
+          "index": 43,
+          "name": "Sky #44",
+          "zip": "skies/43.zip",
+          "size": 1759482
+        },
+        {
+          "id": "44",
+          "index": 44,
+          "name": "Sky #45",
+          "zip": "skies/44.zip",
+          "size": 722720
+        },
+        {
+          "id": "45",
+          "index": 45,
+          "name": "Sky #46",
+          "zip": "skies/45.zip",
+          "size": 416300
+        },
+        {
+          "id": "46",
+          "index": 46,
+          "name": "Sky #47",
+          "zip": "skies/46.zip",
+          "size": 224955
+        },
+        {
+          "id": "47",
+          "index": 47,
+          "name": "Sky #48",
+          "zip": "skies/47.zip",
+          "size": 72809
+        },
+        {
+          "id": "48",
+          "index": 48,
+          "name": "Sky #49",
+          "zip": "skies/48.zip",
+          "size": 1485035
+        },
+        {
+          "id": "49",
+          "index": 49,
+          "name": "Sky #50",
+          "zip": "skies/49.zip",
+          "size": 971723
+        },
+        {
+          "id": "50",
+          "index": 50,
+          "name": "Sky #51",
+          "zip": "skies/50.zip",
+          "size": 238119
+        },
+        {
+          "id": "51",
+          "index": 51,
+          "name": "Sky #52",
+          "zip": "skies/51.zip",
+          "size": 234739
+        },
+        {
+          "id": "52",
+          "index": 52,
+          "name": "Sky #53",
+          "zip": "skies/52.zip",
+          "size": 1003952
+        },
+        {
+          "id": "53",
+          "index": 53,
+          "name": "Sky #54",
+          "zip": "skies/53.zip",
+          "size": 792028
+        },
+        {
+          "id": "54",
+          "index": 54,
+          "name": "Sky #55",
+          "zip": "skies/54.zip",
+          "size": 318923
+        },
+        {
+          "id": "55",
+          "index": 55,
+          "name": "Sky #56",
+          "zip": "skies/55.zip",
+          "size": 1283053
+        },
+        {
+          "id": "56",
+          "index": 56,
+          "name": "Sky #57",
+          "zip": "skies/56.zip",
+          "size": 577200
+        },
+        {
+          "id": "57",
+          "index": 57,
+          "name": "Sky #58",
+          "zip": "skies/57.zip",
+          "size": 1075860
+        },
+        {
+          "id": "58",
+          "index": 58,
+          "name": "Sky #59",
+          "zip": "skies/58.zip",
+          "size": 3226540
+        },
+        {
+          "id": "59",
+          "index": 59,
+          "name": "Sky #60",
+          "zip": "skies/59.zip",
+          "size": 968622
+        },
+        {
+          "id": "60",
+          "index": 60,
+          "name": "Sky #61",
+          "zip": "skies/60.zip",
+          "size": 454800
+        },
+        {
+          "id": "61",
+          "index": 61,
+          "name": "Sky #62",
+          "zip": "skies/61.zip",
+          "size": 1167621
+        },
+        {
+          "id": "62",
+          "index": 62,
+          "name": "Sky #63",
+          "zip": "skies/62.zip",
+          "size": 1861078
+        },
+        {
+          "id": "63",
+          "index": 63,
+          "name": "Sky #64",
+          "zip": "skies/63.zip",
+          "size": 3660417
+        },
+        {
+          "id": "64",
+          "index": 64,
+          "name": "Sky #65",
+          "zip": "skies/64.zip",
+          "size": 3168953
+        },
+        {
+          "id": "65",
+          "index": 65,
+          "name": "Sky #66",
+          "zip": "skies/65.zip",
+          "size": 1037202
+        },
+        {
+          "id": "66",
+          "index": 66,
+          "name": "Sky #67",
+          "zip": "skies/66.zip",
+          "size": 3096673
+        },
+        {
+          "id": "67",
+          "index": 67,
+          "name": "Sky #68",
+          "zip": "skies/67.zip",
+          "size": 4171780
+        }
+      ]
+    },
+    {
+      "id": "invs",
+      "title": "Inventories",
+      "items": [
+        {
+          "id": "0",
+          "index": 0,
+          "name": "Inventory #1",
+          "zip": "invs/0.zip",
+          "size": 2322728,
+          "frames": 44
+        },
+        {
+          "id": "1",
+          "index": 1,
+          "name": "Inventory #2",
+          "zip": "invs/1.zip",
+          "size": 1503033,
+          "frames": 25
+        },
+        {
+          "id": "2",
+          "index": 2,
+          "name": "Inventory #3",
+          "zip": "invs/2.zip",
+          "size": 753723,
+          "frames": 17
+        },
+        {
+          "id": "3",
+          "index": 3,
+          "name": "Inventory #4",
+          "zip": "invs/3.zip",
+          "size": 2659961,
+          "frames": 48
+        },
+        {
+          "id": "4",
+          "index": 4,
+          "name": "Inventory #5",
+          "zip": "invs/4.zip",
+          "size": 1367698,
+          "frames": 25
+        },
+        {
+          "id": "5",
+          "index": 5,
+          "name": "Inventory #6",
+          "zip": "invs/5.zip",
+          "size": 629529,
+          "frames": 15
+        },
+        {
+          "id": "6",
+          "index": 6,
+          "name": "Inventory #7",
+          "zip": "invs/6.zip",
+          "size": 516757,
+          "frames": 20
+        },
+        {
+          "id": "7",
+          "index": 7,
+          "name": "Inventory #8",
+          "zip": "invs/7.zip",
+          "size": 510389,
+          "frames": 12
+        },
+        {
+          "id": "8",
+          "index": 8,
+          "name": "Inventory #9",
+          "zip": "invs/8.zip",
+          "size": 918121,
+          "frames": 38
+        },
+        {
+          "id": "9",
+          "index": 9,
+          "name": "Inventory #10",
+          "zip": "invs/9.zip",
+          "size": 692754,
+          "frames": 23
+        },
+        {
+          "id": "10",
+          "index": 10,
+          "name": "Inventory #11",
+          "zip": "invs/10.zip",
+          "size": 2116639,
+          "frames": 40
+        },
+        {
+          "id": "11",
+          "index": 11,
+          "name": "Inventory #12",
+          "zip": "invs/11.zip",
+          "size": 490082,
+          "frames": 12
+        },
+        {
+          "id": "12",
+          "index": 12,
+          "name": "Inventory #13",
+          "zip": "invs/12.zip",
+          "size": 1298935,
+          "frames": 22
+        },
+        {
+          "id": "13",
+          "index": 13,
+          "name": "Inventory #14",
+          "zip": "invs/13.zip",
+          "size": 1691587,
+          "frames": 41
+        },
+        {
+          "id": "14",
+          "index": 14,
+          "name": "Inventory #15",
+          "zip": "invs/14.zip",
+          "size": 403581,
+          "frames": 8
+        },
+        {
+          "id": "15",
+          "index": 15,
+          "name": "Inventory #16",
+          "zip": "invs/15.zip",
+          "size": 1197631,
+          "frames": 20
+        },
+        {
+          "id": "16",
+          "index": 16,
+          "name": "Inventory #17",
+          "zip": "invs/16.zip",
+          "size": 1267266,
+          "frames": 28
+        },
+        {
+          "id": "17",
+          "index": 17,
+          "name": "Inventory #18",
+          "zip": "invs/17.zip",
+          "size": 383079,
+          "frames": 9
+        },
+        {
+          "id": "18",
+          "index": 18,
+          "name": "Inventory #19",
+          "zip": "invs/18.zip",
+          "size": 1197748,
+          "frames": 45
+        },
+        {
+          "id": "19",
+          "index": 19,
+          "name": "Inventory #20",
+          "zip": "invs/19.zip",
+          "size": 1058190,
+          "frames": 28
+        },
+        {
+          "id": "20",
+          "index": 20,
+          "name": "Inventory #21",
+          "zip": "invs/20.zip",
+          "size": 1091605,
+          "frames": 36
+        },
+        {
+          "id": "21",
+          "index": 21,
+          "name": "Inventory #22",
+          "zip": "invs/21.zip",
+          "size": 1204074,
+          "frames": 28
+        },
+        {
+          "id": "22",
+          "index": 22,
+          "name": "Inventory #23",
+          "zip": "invs/22.zip",
+          "size": 1287965,
+          "frames": 26
+        },
+        {
+          "id": "23",
+          "index": 23,
+          "name": "Inventory #24",
+          "zip": "invs/23.zip",
+          "size": 846072,
+          "frames": 24
+        },
+        {
+          "id": "24",
+          "index": 24,
+          "name": "Inventory #25",
+          "zip": "invs/24.zip",
+          "size": 800543,
+          "frames": 15
+        },
+        {
+          "id": "25",
+          "index": 25,
+          "name": "Inventory #26",
+          "zip": "invs/25.zip",
+          "size": 830446,
+          "frames": 13
+        },
+        {
+          "id": "26",
+          "index": 26,
+          "name": "Inventory #27",
+          "zip": "invs/26.zip",
+          "size": 2729007,
+          "frames": 41
+        },
+        {
+          "id": "27",
+          "index": 27,
+          "name": "Inventory #28",
+          "zip": "invs/27.zip",
+          "size": 1668542,
+          "frames": 40
+        },
+        {
+          "id": "28",
+          "index": 28,
+          "name": "Inventory #29",
+          "zip": "invs/28.zip",
+          "size": 926174,
+          "frames": 40
+        },
+        {
+          "id": "29",
+          "index": 29,
+          "name": "Inventory #30",
+          "zip": "invs/29.zip",
+          "size": 707116,
+          "frames": 10
+        },
+        {
+          "id": "30",
+          "index": 30,
+          "name": "Inventory #31",
+          "zip": "invs/30.zip",
+          "size": 1460333,
+          "frames": 25
+        },
+        {
+          "id": "31",
+          "index": 31,
+          "name": "Inventory #32",
+          "zip": "invs/31.zip",
+          "size": 1097278,
+          "frames": 17
+        },
+        {
+          "id": "32",
+          "index": 32,
+          "name": "Inventory #33",
+          "zip": "invs/32.zip",
+          "size": 852115,
+          "frames": 24
+        },
+        {
+          "id": "33",
+          "index": 33,
+          "name": "Inventory #34",
+          "zip": "invs/33.zip",
+          "size": 536392,
+          "frames": 11
+        },
+        {
+          "id": "34",
+          "index": 34,
+          "name": "Inventory #35",
+          "zip": "invs/34.zip",
+          "size": 915690,
+          "frames": 17
+        },
+        {
+          "id": "35",
+          "index": 35,
+          "name": "Inventory #36",
+          "zip": "invs/35.zip",
+          "size": 1155422,
+          "frames": 20
+        },
+        {
+          "id": "36",
+          "index": 36,
+          "name": "Inventory #37",
+          "zip": "invs/36.zip",
+          "size": 685633,
+          "frames": 12
+        },
+        {
+          "id": "37",
+          "index": 37,
+          "name": "Inventory #38",
+          "zip": "invs/37.zip",
+          "size": 542658,
+          "frames": 10
+        },
+        {
+          "id": "38",
+          "index": 38,
+          "name": "Inventory #39",
+          "zip": "invs/38.zip",
+          "size": 715470,
+          "frames": 32
+        },
+        {
+          "id": "39",
+          "index": 39,
+          "name": "Inventory #40",
+          "zip": "invs/39.zip",
+          "size": 319720,
+          "frames": 6
+        },
+        {
+          "id": "40",
+          "index": 40,
+          "name": "Inventory #41",
+          "zip": "invs/40.zip",
+          "size": 776100,
+          "frames": 13
+        },
+        {
+          "id": "41",
+          "index": 41,
+          "name": "Inventory #42",
+          "zip": "invs/41.zip",
+          "size": 1323249,
+          "frames": 21
+        },
+        {
+          "id": "42",
+          "index": 42,
+          "name": "Inventory #43",
+          "zip": "invs/42.zip",
+          "size": 1115015,
+          "frames": 22
+        },
+        {
+          "id": "43",
+          "index": 43,
+          "name": "Inventory #44",
+          "zip": "invs/43.zip",
+          "size": 1521461,
+          "frames": 37
+        },
+        {
+          "id": "44",
+          "index": 44,
+          "name": "Inventory #45",
+          "zip": "invs/44.zip",
+          "size": 1366352,
+          "frames": 29
+        },
+        {
+          "id": "45",
+          "index": 45,
+          "name": "Inventory #46",
+          "zip": "invs/45.zip",
+          "size": 676548,
+          "frames": 12
+        },
+        {
+          "id": "46",
+          "index": 46,
+          "name": "Inventory #47",
+          "zip": "invs/46.zip",
+          "size": 199951,
+          "frames": 33
+        },
+        {
+          "id": "47",
+          "index": 47,
+          "name": "Inventory #48",
+          "zip": "invs/47.zip",
+          "size": 2375997,
+          "frames": 43
+        },
+        {
+          "id": "48",
+          "index": 48,
+          "name": "Inventory #49",
+          "zip": "invs/48.zip",
+          "size": 2398591,
+          "frames": 40
+        },
+        {
+          "id": "49",
+          "index": 49,
+          "name": "Inventory #50",
+          "zip": "invs/49.zip",
+          "size": 930889,
+          "frames": 21
+        },
+        {
+          "id": "50",
+          "index": 50,
+          "name": "Inventory #51",
+          "zip": "invs/50.zip",
+          "size": 1087360,
+          "frames": 37
+        },
+        {
+          "id": "51",
+          "index": 51,
+          "name": "Inventory #52",
+          "zip": "invs/51.zip",
+          "size": 150631,
+          "frames": 3
+        },
+        {
+          "id": "52",
+          "index": 52,
+          "name": "Inventory #53",
+          "zip": "invs/52.zip",
+          "size": 94703,
+          "frames": 11
+        },
+        {
+          "id": "53",
+          "index": 53,
+          "name": "Inventory #54",
+          "zip": "invs/53.zip",
+          "size": 887621,
+          "frames": 14
+        },
+        {
+          "id": "54",
+          "index": 54,
+          "name": "Inventory #55",
+          "zip": "invs/54.zip",
+          "size": 188772,
+          "frames": 20
+        },
+        {
+          "id": "55",
+          "index": 55,
+          "name": "Inventory #56",
+          "zip": "invs/55.zip",
+          "size": 729123,
+          "frames": 32
+        },
+        {
+          "id": "56",
+          "index": 56,
+          "name": "Inventory #57",
+          "zip": "invs/56.zip",
+          "size": 2110808,
+          "frames": 39
+        },
+        {
+          "id": "57",
+          "index": 57,
+          "name": "Inventory #58",
+          "zip": "invs/57.zip",
+          "size": 536507,
+          "frames": 20
+        },
+        {
+          "id": "58",
+          "index": 58,
+          "name": "Inventory #59",
+          "zip": "invs/58.zip",
+          "size": 5930220,
+          "frames": 99
+        },
+        {
+          "id": "59",
+          "index": 59,
+          "name": "Inventory #60",
+          "zip": "invs/59.zip",
+          "size": 2495066,
+          "frames": 72
+        },
+        {
+          "id": "60",
+          "index": 60,
+          "name": "Inventory #61",
+          "zip": "invs/60.zip",
+          "size": 2128775,
+          "frames": 48
+        },
+        {
+          "id": "61",
+          "index": 61,
+          "name": "Inventory #62",
+          "zip": "invs/61.zip",
+          "size": 633153,
+          "frames": 13
+        },
+        {
+          "id": "62",
+          "index": 62,
+          "name": "Inventory #63",
+          "zip": "invs/62.zip",
+          "size": 863265,
+          "frames": 16
+        }
+      ]
+    },
+    {
+      "id": "clicks",
+      "title": "Click Sounds",
+      "items": [
+        {
+          "id": "0",
+          "index": 0,
+          "name": "Box",
+          "zip": "clicks/0.zip",
+          "size": 8123
+        },
+        {
+          "id": "1",
+          "index": 1,
+          "name": "Tech Select",
+          "zip": "clicks/1.zip",
+          "size": 7537
+        },
+        {
+          "id": "2",
+          "index": 2,
+          "name": "16 Bit",
+          "zip": "clicks/2.zip",
+          "size": 7689
+        },
+        {
+          "id": "3",
+          "index": 3,
+          "name": "Betta",
+          "zip": "clicks/3.zip",
+          "size": 13698
+        },
+        {
+          "id": "4",
+          "index": 4,
+          "name": "Soft Click",
+          "zip": "clicks/4.zip",
+          "size": 9297
+        },
+        {
+          "id": "5",
+          "index": 5,
+          "name": "Pop",
+          "zip": "clicks/5.zip",
+          "size": 9155
+        },
+        {
+          "id": "6",
+          "index": 6,
+          "name": "Crisp",
+          "zip": "clicks/6.zip",
+          "size": 15641
+        },
+        {
+          "id": "7",
+          "index": 7,
+          "name": "Tick",
+          "zip": "clicks/7.zip",
+          "size": 8253
+        },
+        {
+          "id": "8",
+          "index": 8,
+          "name": "Blip",
+          "zip": "clicks/8.zip",
+          "size": 12489
+        },
+        {
+          "id": "9",
+          "index": 9,
+          "name": "Snap",
+          "zip": "clicks/9.zip",
+          "size": 6865
+        },
+        {
+          "id": "10",
+          "index": 10,
+          "name": "Pulse",
+          "zip": "clicks/10.zip",
+          "size": 7417
+        },
+        {
+          "id": "11",
+          "index": 11,
+          "name": "Wood",
+          "zip": "clicks/11.zip",
+          "size": 7633
+        },
+        {
+          "id": "12",
+          "index": 12,
+          "name": "Glass",
+          "zip": "clicks/12.zip",
+          "size": 10089
+        },
+        {
+          "id": "13",
+          "index": 13,
+          "name": "Bubble",
+          "zip": "clicks/13.zip",
+          "size": 15905
+        },
+        {
+          "id": "14",
+          "index": 14,
+          "name": "Switch",
+          "zip": "clicks/14.zip",
+          "size": 9191
+        },
+        {
+          "id": "15",
+          "index": 15,
+          "name": "Tap",
+          "zip": "clicks/15.zip",
+          "size": 8657
+        },
+        {
+          "id": "16",
+          "index": 16,
+          "name": "Retro",
+          "zip": "clicks/16.zip",
+          "size": 6297
+        }
+      ]
+    },
+    {
+      "id": "glows",
+      "title": "Glow Shaders",
+      "items": [
+        {
+          "id": "0",
+          "index": 0,
+          "name": "Glow #1",
+          "zip": "glows/0.zip",
+          "size": 752
+        },
+        {
+          "id": "1",
+          "index": 1,
+          "name": "Glow #2",
+          "zip": "glows/1.zip",
+          "size": 747
+        },
+        {
+          "id": "2",
+          "index": 2,
+          "name": "Glow #3",
+          "zip": "glows/2.zip",
+          "size": 754
+        },
+        {
+          "id": "3",
+          "index": 3,
+          "name": "Glow #4",
+          "zip": "glows/3.zip",
+          "size": 793
+        },
+        {
+          "id": "4",
+          "index": 4,
+          "name": "Glow #5",
+          "zip": "glows/4.zip",
+          "size": 768
+        },
+        {
+          "id": "5",
+          "index": 5,
+          "name": "Glow #6",
+          "zip": "glows/5.zip",
+          "size": 754
+        },
+        {
+          "id": "6",
+          "index": 6,
+          "name": "Glow #7",
+          "zip": "glows/6.zip",
+          "size": 757
+        },
+        {
+          "id": "7",
+          "index": 7,
+          "name": "Glow #8",
+          "zip": "glows/7.zip",
+          "size": 756
+        },
+        {
+          "id": "8",
+          "index": 8,
+          "name": "Glow #9",
+          "zip": "glows/8.zip",
+          "size": 785
+        }
+      ]
+    },
+    {
+      "id": "talismans",
+      "title": "Talismans",
+      "items": [
+        {
+          "id": "adolf",
+          "index": 0,
+          "name": "Adolf",
+          "zip": "talismans/adolf.zip",
+          "size": 7976
+        },
+        {
+          "id": "allium",
+          "index": 1,
+          "name": "Allium",
+          "zip": "talismans/allium.zip",
+          "size": 8022
+        },
+        {
+          "id": "angel",
+          "index": 2,
+          "name": "Angel",
+          "zip": "talismans/angel.zip",
+          "size": 7807
+        },
+        {
+          "id": "anonymous",
+          "index": 3,
+          "name": "Anonymous",
+          "zip": "talismans/anonymous.zip",
+          "size": 8746
+        },
+        {
+          "id": "archive",
+          "index": 4,
+          "name": "Archive",
+          "zip": "talismans/archive.zip",
+          "size": 2350537
+        },
+        {
+          "id": "bright",
+          "index": 5,
+          "name": "Bright",
+          "zip": "talismans/bright.zip",
+          "size": 8939
+        },
+        {
+          "id": "candle",
+          "index": 6,
+          "name": "Candle",
+          "zip": "talismans/candle.zip",
+          "size": 8072
+        },
+        {
+          "id": "chatgpt",
+          "index": 7,
+          "name": "Chatgpt",
+          "zip": "talismans/chatgpt.zip",
+          "size": 827436
+        },
+        {
+          "id": "cola",
+          "index": 8,
+          "name": "Cola",
+          "zip": "talismans/cola.zip",
+          "size": 516094
+        },
+        {
+          "id": "creeper",
+          "index": 9,
+          "name": "Creeper",
+          "zip": "talismans/creeper.zip",
+          "size": 8072
+        },
+        {
+          "id": "crown",
+          "index": 10,
+          "name": "Crown",
+          "zip": "talismans/crown.zip",
+          "size": 7561
+        },
+        {
+          "id": "custom",
+          "index": 11,
+          "name": "Custom",
+          "zip": "talismans/custom.zip",
+          "size": 8864
+        },
+        {
+          "id": "cyber",
+          "index": 12,
+          "name": "Cyber",
+          "zip": "talismans/cyber.zip",
+          "size": 7708
+        },
+        {
+          "id": "dark",
+          "index": 13,
+          "name": "Dark",
+          "zip": "talismans/dark.zip",
+          "size": 27665
+        },
+        {
+          "id": "demon",
+          "index": 14,
+          "name": "Demon",
+          "zip": "talismans/demon.zip",
+          "size": 9391
+        },
+        {
+          "id": "fade",
+          "index": 15,
+          "name": "Fade",
+          "zip": "talismans/fade.zip",
+          "size": 8437
+        },
+        {
+          "id": "flame",
+          "index": 16,
+          "name": "Flame",
+          "zip": "talismans/flame.zip",
+          "size": 7417
+        },
+        {
+          "id": "fly",
+          "index": 17,
+          "name": "Fly",
+          "zip": "talismans/fly.zip",
+          "size": 351218
+        },
+        {
+          "id": "frost",
+          "index": 18,
+          "name": "Frost",
+          "zip": "talismans/frost.zip",
+          "size": 8257
+        },
+        {
+          "id": "ghost",
+          "index": 19,
+          "name": "Ghost",
+          "zip": "talismans/ghost.zip",
+          "size": 8159
+        },
+        {
+          "id": "gingerbread",
+          "index": 20,
+          "name": "Gingerbread",
+          "zip": "talismans/gingerbread.zip",
+          "size": 368460
+        },
+        {
+          "id": "gold",
+          "index": 21,
+          "name": "Gold",
+          "zip": "talismans/gold.zip",
+          "size": 8515
+        },
+        {
+          "id": "grey",
+          "index": 22,
+          "name": "Grey",
+          "zip": "talismans/grey.zip",
+          "size": 10309
+        },
+        {
+          "id": "halloween",
+          "index": 23,
+          "name": "Halloween",
+          "zip": "talismans/halloween.zip",
+          "size": 17466
+        },
+        {
+          "id": "hat",
+          "index": 24,
+          "name": "Hat",
+          "zip": "talismans/hat.zip",
+          "size": 7836
+        },
+        {
+          "id": "heart",
+          "index": 25,
+          "name": "Heart",
+          "zip": "talismans/heart.zip",
+          "size": 7370
+        },
+        {
+          "id": "iku",
+          "index": 26,
+          "name": "Iku",
+          "zip": "talismans/iku.zip",
+          "size": 7939
+        },
+        {
+          "id": "indication",
+          "index": 27,
+          "name": "Indication",
+          "zip": "talismans/indication.zip",
+          "size": 854497
+        },
+        {
+          "id": "king",
+          "index": 28,
+          "name": "King",
+          "zip": "talismans/king.zip",
+          "size": 7641
+        },
+        {
+          "id": "kirieshki",
+          "index": 29,
+          "name": "Kirieshki",
+          "zip": "talismans/kirieshki.zip",
+          "size": 841447
+        },
+        {
+          "id": "light",
+          "index": 30,
+          "name": "Light",
+          "zip": "talismans/light.zip",
+          "size": 8568
+        },
+        {
+          "id": "lux",
+          "index": 31,
+          "name": "Lux",
+          "zip": "talismans/lux.zip",
+          "size": 13412
+        },
+        {
+          "id": "moon",
+          "index": 32,
+          "name": "Moon",
+          "zip": "talismans/moon.zip",
+          "size": 1040710
+        },
+        {
+          "id": "neon",
+          "index": 33,
+          "name": "Neon",
+          "zip": "talismans/neon.zip",
+          "size": 7816
+        },
+        {
+          "id": "nether_star",
+          "index": 34,
+          "name": "Nether Star",
+          "zip": "talismans/nether_star.zip",
+          "size": 8266
+        },
+        {
+          "id": "netherite",
+          "index": 35,
+          "name": "Netherite",
+          "zip": "talismans/netherite.zip",
+          "size": 8673
+        },
+        {
+          "id": "new_year",
+          "index": 36,
+          "name": "New Year",
+          "zip": "talismans/new_year.zip",
+          "size": 11135
+        },
+        {
+          "id": "poppy",
+          "index": 37,
+          "name": "Poppy",
+          "zip": "talismans/poppy.zip",
+          "size": 7696
+        },
+        {
+          "id": "prizrak",
+          "index": 38,
+          "name": "Prizrak",
+          "zip": "talismans/prizrak.zip",
+          "size": 98692
+        },
+        {
+          "id": "pulse",
+          "index": 39,
+          "name": "Pulse",
+          "zip": "talismans/pulse.zip",
+          "size": 42309
+        },
+        {
+          "id": "pumpkin",
+          "index": 40,
+          "name": "Pumpkin",
+          "zip": "talismans/pumpkin.zip",
+          "size": 12844
+        },
+        {
+          "id": "rank",
+          "index": 41,
+          "name": "Rank",
+          "zip": "talismans/rank.zip",
+          "size": 7502
+        },
+        {
+          "id": "rift",
+          "index": 42,
+          "name": "Rift",
+          "zip": "talismans/rift.zip",
+          "size": 26970
+        },
+        {
+          "id": "ruby",
+          "index": 43,
+          "name": "Ruby",
+          "zip": "talismans/ruby.zip",
+          "size": 10465
+        },
+        {
+          "id": "snowglobe",
+          "index": 44,
+          "name": "Snowglobe",
+          "zip": "talismans/snowglobe.zip",
+          "size": 11264
+        },
+        {
+          "id": "spiderman",
+          "index": 45,
+          "name": "Spiderman",
+          "zip": "talismans/spiderman.zip",
+          "size": 10240
+        },
+        {
+          "id": "technoblade",
+          "index": 46,
+          "name": "Technoblade",
+          "zip": "talismans/technoblade.zip",
+          "size": 9873
+        },
+        {
+          "id": "temniy",
+          "index": 47,
+          "name": "Temniy",
+          "zip": "talismans/temniy.zip",
+          "size": 7778
+        },
+        {
+          "id": "tiktok",
+          "index": 48,
+          "name": "Tiktok",
+          "zip": "talismans/tiktok.zip",
+          "size": 786827
+        },
+        {
+          "id": "veriti",
+          "index": 49,
+          "name": "Veriti",
+          "zip": "talismans/veriti.zip",
+          "size": 162274
+        }
+      ]
+    },
+    {
+      "id": "spheres",
+      "title": "Spheres",
+      "items": []
+    }
+  ]
+}
